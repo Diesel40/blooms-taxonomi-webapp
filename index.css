@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+/* Simple card and button utility styles (replacing shadcn/ui) */
+.card { @apply rounded-2xl border bg-white shadow; }
+.card-header { @apply px-4 pt-4 pb-2; }
+.card-title { @apply text-lg font-semibold; }
+.card-content { @apply px-4 pb-4; }
+
+.btn { @apply inline-flex items-center gap-2 rounded-lg border bg-white px-3 py-2 text-sm shadow-sm transition hover:shadow; }
+.btn-secondary { @apply bg-slate-100; }
+.btn-ghost { @apply border-0 bg-transparent hover:bg-slate-100; }
+.btn-icon { @apply p-2 rounded-full; }
+.tabs { @apply mt-2; }
+.tabs-list { @apply inline-flex rounded-xl bg-slate-100 p-1; }
+.tabs-trigger { @apply px-3 py-1.5 text-sm rounded-lg; }
+.tabs-trigger-active { @apply bg-white shadow; }
+.badge { @apply flex items-center gap-2 rounded-full bg-white/80 px-3 py-1 shadow; }
